@@ -1,0 +1,206 @@
+/* FELT — shared styles for the legal pages.
+   Palette and type mirror lib/theme.ts so the web presence reads as the app. */
+:root {
+  --wash-1: #FBE4E4;
+  --wash-2: #F6D9C8;
+  --wash-3: #EAD6F0;
+  --ink: #2E2430;
+  --ink-soft: #6B5B66;
+  --accent: #E38C93;
+  --gold: #E3B564;
+  --surface: rgba(255, 255, 255, 0.62);
+  --surface-solid: #FFFFFF;
+  --border: rgba(255, 255, 255, 0.85);
+  --rule: rgba(46, 36, 48, 0.10);
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--ink);
+  background: linear-gradient(160deg, var(--wash-1) 0%, var(--wash-2) 48%, var(--wash-3) 100%);
+  background-attachment: fixed;
+  padding: 32px 20px 80px;
+}
+
+.wrap { max-width: 760px; margin: 0 auto; }
+
+/* --- masthead --- */
+.mast { text-align: center; padding: 24px 0 36px; }
+
+.wordmark {
+  font-family: "Playwrite AU SA", Inter, cursive;
+  font-size: 40px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  text-decoration: none;
+  display: inline-block;
+}
+
+.slogan {
+  margin: 10px 0 0;
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+/* --- card --- */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 44px 40px;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 18px 50px rgba(46, 36, 48, 0.08);
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.updated {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.lede {
+  margin: 20px 0 0;
+  font-size: 18px;
+  color: var(--ink);
+}
+
+h2 {
+  margin: 44px 0 14px;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+}
+
+h2:first-of-type { border-top: none; padding-top: 0; }
+
+h3 {
+  margin: 26px 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+}
+
+p { margin: 0 0 14px; }
+
+ul { margin: 0 0 16px; padding-left: 22px; }
+li { margin-bottom: 8px; }
+
+a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+a:hover { color: var(--ink); }
+
+strong { font-weight: 600; }
+
+/* --- callouts --- */
+.note {
+  margin: 22px 0;
+  padding: 18px 22px;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 14px 14px 0;
+  background: rgba(255, 255, 255, 0.55);
+  font-size: 16px;
+}
+
+.note.gold { border-left-color: var(--gold); }
+.note p:last-child { margin-bottom: 0; }
+
+/* Fill-me-in markers. Deliberately loud so none ship unnoticed. */
+.fill {
+  background: #FFE9A8;
+  border-bottom: 1px dashed #B99433;
+  padding: 0 4px;
+  border-radius: 3px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* --- tables --- */
+.table-scroll { overflow-x: auto; margin: 0 0 18px; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  min-width: 460px;
+}
+
+th, td {
+  text-align: left;
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+}
+
+th {
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+tbody tr:last-child td { border-bottom: none; }
+
+/* --- table of contents --- */
+.toc { margin: 26px 0 8px; padding: 22px 26px; background: rgba(255,255,255,0.45); border-radius: 16px; }
+.toc h2 { margin: 0 0 10px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); border: none; padding: 0; }
+.toc ol { margin: 0; padding-left: 20px; font-size: 15px; }
+.toc li { margin-bottom: 5px; }
+.toc a { text-decoration: none; color: var(--ink); }
+.toc a:hover { color: var(--accent); text-decoration: underline; }
+
+/* --- footer --- */
+footer {
+  margin: 36px auto 0;
+  max-width: 760px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+footer a { color: var(--ink-soft); margin: 0 10px; }
+
+/* --- landing page --- */
+.links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+.links a {
+  flex: 1 1 220px;
+  padding: 20px 24px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.6);
+  border: 1px solid var(--border);
+  text-decoration: none;
+  color: var(--ink);
+  transition: transform 0.15s ease;
+}
+.links a:hover { transform: translateY(-2px); }
+.links strong { display: block; font-size: 17px; margin-bottom: 3px; }
+.links span { font-size: 14px; color: var(--ink-soft); }
+
+@media (max-width: 640px) {
+  body { padding: 20px 14px 60px; font-size: 16px; }
+  .card { padding: 30px 22px; border-radius: 20px; }
+  h1 { font-size: 26px; }
+  h2 { font-size: 19px; margin-top: 36px; }
+  .wordmark { font-size: 32px; }
+}
