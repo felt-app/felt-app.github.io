@@ -126,16 +126,6 @@ strong { font-weight: 600; }
 .note.gold { border-left-color: var(--gold); }
 .note p:last-child { margin-bottom: 0; }
 
-/* Fill-me-in markers. Deliberately loud so none ship unnoticed. */
-.fill {
-  background: #FFE9A8;
-  border-bottom: 1px dashed #B99433;
-  padding: 0 4px;
-  border-radius: 3px;
-  font-weight: 600;
-  white-space: nowrap;
-}
-
 /* --- tables --- */
 .table-scroll { overflow-x: auto; margin: 0 0 18px; }
 
